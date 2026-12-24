@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"docbookexport-desc": "چُݨے وکی صفحیاں توں DocBook بݨاوݨ کیتے <code><nowiki>{{#docbook:}}</nowiki></code> پارسر فنکشن رلیندی ہے",
+	"getdocbook": "DocBook گھنو",
+	"apihelp-getdocbook-summary": "وکی صفحے توں DocBook بݨاؤ"
+}
